@@ -10,6 +10,8 @@
 
 **A helicopter simulator that teaches you to fly, one step at a time.**
 
+<p align="center"><img src="media/sim-flight.jpg" alt="A green 700-size helicopter in flight in front of snowy mountains, a picture from the simulator" width="100%"></p>
+
 **A patient teacher.** A co-pilot holds the controls you have not learned yet, and hands them over one by one.<br>
 **Flight you can trust.** The physics is checked against flight logs from real helicopters.<br>
 **Your own radio.** Plug in your transmitter over USB and fly.
