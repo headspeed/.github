@@ -10,7 +10,7 @@
 
 **A helicopter simulator that teaches you to fly, one step at a time.**
 
-<p align="center"><img src="media/sim-flight.webp" alt="A 700-size helicopter hovering over a grass field below a mountain" width="100%"></p>
+<p align="center"><img src="media/sim-alpine.webp" alt="A green 700-size helicopter on its landing pad in an alpine valley, a picture from the simulator" width="100%"></p>
 
 **A patient teacher.** A co-pilot holds the controls you have not learned yet, and hands them over one by one.<br>
 **Flight you can trust.** The physics is checked against flight logs from real helicopters.<br>
